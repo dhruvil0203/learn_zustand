@@ -18,46 +18,67 @@ It includes examples of managing both **counter state** and **theme (dark/light)
 
 ## 📂 Project Structure
 
+```
 zustand-tutorial/
+│
 ├── public/
-│ └── favicon.ico
+│   └── favicon.ico
+│
 ├── src/
-│ ├── store/
-│ │ ├── Counter.js # Counter store (Zustand)
-│ │ └── Theme.js # Theme store (Zustand)
-│ ├── App.jsx # Main component
-│ ├── main.jsx # Entry point
-│ └── App.css
+│   ├── store/
+│   │   ├── Counter.js      # Counter store (Zustand)
+│   │   └── Theme.js        # Theme store (Zustand)
+│   │
+│   ├── App.jsx             # Main component
+│   ├── main.jsx            # Entry point
+│   └── App.css
+│
 ├── index.html
 └── package.json
+```
 
 ---
 
 ## 🧰 Tech Stack
 
-- **Frontend:** React + Vite
-- **State Management:** Zustand
-- **Styling:** CSS (inline & basic styles)
-- **Tooling:** ESLint + HMR (Vite default)
+| Technology  | Purpose                 |
+| ----------- | ----------------------- |
+| **React**   | Frontend framework      |
+| **Vite**    | Build tool & dev server |
+| **Zustand** | State management        |
+| **CSS**     | Styling                 |
+| **ESLint**  | Code linting            |
 
 ---
 
 ## ⚙️ Installation & Setup
 
-Follow these steps to run the project locally 👇
+Follow these steps to run the project locally:
+
+### 1️⃣ Clone the repository
 
 ```bash
-# 1️⃣ Clone the repository
 git clone https://github.com/your-username/zustand-tutorial.git
+```
 
-# 2️⃣ Navigate into the folder
+### 2️⃣ Navigate into the folder
+
+```bash
 cd zustand-tutorial
+```
 
-# 3️⃣ Install dependencies
+### 3️⃣ Install dependencies
+
+```bash
 npm install
 # or
 pnpm install
+```
 
-# 4️⃣ Start the development server
+### 4️⃣ Start the development server
+
+```bash
 npm run dev
 ```
+
+The app will be available at `http://localhost:5173`
